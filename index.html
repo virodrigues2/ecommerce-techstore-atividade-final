@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TechStore - Loja Virtual Simples</title>
+
+  <!--
+    Atividade Final - E-commerce com HTML, CSS, JS e API
+    Desenvolvido por: Vitória Mendes Rodrigues
+  -->
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a href="#inicio" class="skip-link">Pular para o conteúdo</a>
+
+  <!-- =========================
+       CABEÇALHO
+       ========================= -->
+  <header class="topo">
+    <div class="container topo__conteudo">
+
+      <div class="topo__esquerda">
+        <h1 class="logo">TechStore</h1>
+
+        <nav class="menu" aria-label="Menu principal">
+          <ul class="menu__lista">
+            <li><a href="#inicio">Início</a></li>
+            <li><a href="#produtos">Produtos</a></li>
+            <li><a href="#contato">Contato</a></li>
+          </ul>
+        </nav>
+      </div>
+
+      <div class="topo__direita">
+        <button id="botao-tema" class="botao botao--secundario botao--tema">
+          🌙 Tema Escuro
+        </button>
+
+        <p id="data-hora-atual" class="topo__data-hora"></p>
+
+        <p class="topo__carrinho">
+          Carrinho: <span id="contador-carrinho">0</span> itens
+        </p>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- =========================
+       CONTEÚDO PRINCIPAL
+       ========================= -->
+  <main id="inicio">
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero__conteudo">
+        <div>
+          <h2>A sua loja de tecnologia favorita ✨</h2>
+          <p>Os melhores preços e produtos tech para você arrasar nos estudos e no trabalho.</p>
+          <a href="#produtos" class="botao botao--primario">Ver produtos</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================
+         PRODUTOS FIXOS
+         ========================= -->
+    <section id="produtos" class="secao-produtos">
+      <div class="container">
+        <h2>Produtos em destaque</h2>
+
+        <div class="produtos-grid">
+
+          <!-- Produto 1 -->
+          <article class="produto-card">
+            <img src="https://via.placeholder.com/400x260?text=Fone+Bluetooth"
+                 alt="Fone Bluetooth preto com cancelamento de ruído"
+                 class="produto-card__imagem">
+
+            <div class="produto-card__conteudo">
+              <h3>Fone Bluetooth Pro</h3>
+              <p>Som potente, bateria duradoura e conforto.</p>
+              <p class="produto-card__preco">R$ 249,90</p>
+              <button class="botao botao--secundario botao--adicionar-carrinho">
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+
+          <!-- Produto 2 -->
+          <article class="produto-card">
+            <img src="https://via.placeholder.com/400x260?text=Teclado+Mecânico"
+                 alt="Teclado mecânico colorido RGB"
+                 class="produto-card__imagem">
+
+            <div class="produto-card__conteudo">
+              <h3>Teclado Mecânico RGB</h3>
+              <p>Iluminação incrível, digitação confortável e qualidade.</p>
+              <p class="produto-card__preco">R$ 349,90</p>
+              <button class="botao botao--secundario botao--adicionar-carrinho">
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+
+          <!-- Produto 3 -->
+          <article class="produto-card">
+            <img src="https://via.placeholder.com/400x260?text=Mouse+Sem+Fio"
+                 alt="Mouse ergonômico sem fio"
+                 class="produto-card__imagem">
+
+            <div class="produto-card__conteudo">
+              <h3>Mouse Sem Fio Ergonomic</h3>
+              <p>Precisão, conforto e longa duração.</p>
+              <p class="produto-card__preco">R$ 129,90</p>
+              <button class="botao botao--secundario botao--adicionar-carrinho">
+                Adicionar ao carrinho
+              </button>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- =========================
+             PRODUTOS DA API
+             ========================= -->
+        <h2>Produtos da API</h2>
+        <div id="produtos-api" class="produtos-grid">
+          <!-- Cards da API serão inseridos aqui via JavaScript -->
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =========================
+         CONTATO
+         ========================= -->
+    <section id="contato" class="secao-contato">
+      <div class="container">
+        <h2>Contato</h2>
+        <ul class="contato__lista">
+          <li><strong>Email:</strong> atendimento@techstore.com</li>
+          <li><strong>WhatsApp:</strong> (31) 99999-9999</li>
+          <li><strong>Atendimento:</strong> 09h às 18h</li>
+        </ul>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================
+       RODAPÉ
+       ========================= -->
+  <footer class="rodape">
+    <div class="container rodape__conteudo">
+      <p>&copy; 2025 TechStore - Todos os direitos reservados.</p>
+      <p>Desenvolvido por <strong>Vitória Mendes Rodrigues</strong></p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

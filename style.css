@@ -1,0 +1,168 @@
+/* =========================
+   ESTILOS BASE
+   ========================= */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f5f5f7;
+  color: #111;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Tema escuro */
+body.tema-escuro {
+  background: #0a0a0f;
+  color: #eee;
+}
+
+.container {
+  width: min(1120px, 90%);
+  margin: auto;
+}
+
+.skip-link {
+  position: absolute;
+  top: -50px;
+  padding: 10px;
+  background: #000;
+  color: #fff;
+}
+
+.skip-link:focus {
+  top: 10px;
+}
+
+/* =========================
+   CABEÇALHO
+   ========================= */
+
+.topo {
+  background: #0b1120;
+  color: #fff;
+  padding: 1rem 0;
+}
+
+.topo__conteudo {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  align-items: center;
+}
+
+.menu__lista {
+  display: flex;
+  gap: 1rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.menu__lista a {
+  color: #ddd;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* =========================
+   BOTÕES
+   ========================= */
+
+.botao {
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.botao--primario {
+  background: #2563eb;
+  color: #fff;
+}
+
+.botao--secundario {
+  background: #111;
+  color: #fff;
+}
+
+.botao--tema {
+  font-size: 0.8rem;
+  padding: 8px 14px;
+}
+
+/* =========================
+   HERO
+   ========================= */
+
+.hero {
+  padding: 3rem 0;
+}
+
+/* =========================
+   PRODUTOS
+   ========================= */
+
+.secao-produtos {
+  padding: 2rem 0;
+}
+
+.secao-produtos h2 {
+  margin-bottom: 1rem;
+}
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+}
+
+.produto-card {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 15px;
+  box-shadow: 0px 8px 20px #0002;
+}
+
+body.tema-escuro .produto-card {
+  background: #111827;
+}
+
+.produto-card__imagem {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 0.75rem;
+}
+
+.produto-card__preco {
+  font-weight: bold;
+  margin-top: 0.5rem;
+}
+
+/* =========================
+   CONTATO
+   ========================= */
+
+.secao-contato {
+  padding: 2rem 0;
+  background: #e5e7eb;
+}
+
+body.tema-escuro .secao-contato {
+  background: #111827;
+}
+
+/* =========================
+   RODAPÉ
+   ========================= */
+
+.rodape {
+  padding: 1.5rem 0;
+  background: #0b1120;
+  color: #aaa;
+  text-align: center;
+}
